@@ -28,8 +28,8 @@ class Main {
       EspecialidadeVet.CIRURGIAO
     );
 
-    clinica.veterinarios.push(v1);
-    clinica.veterinarios.push(v2);
+    clinica.cadastrarVeterinario(v1);
+    clinica.cadastrarVeterinario(v2);
 
     // ---- Cadastro de animais ---------------------------------------------
     const dog = new Cachorro(
@@ -55,8 +55,8 @@ class Main {
       "55566677788"
     );
 
-    clinica.animais.push(dog);
-    clinica.animais.push(cat);
+    clinica.cadastrarAnimal(dog);
+    clinica.cadastrarAnimal(cat);
 
     // ---- Agendamento -----------------------------------------------------
     const c1 = clinica.agendarConsulta("Rex", "Dr. Carlos", new Date());
