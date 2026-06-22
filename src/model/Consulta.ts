@@ -46,21 +46,4 @@ export class Consulta {
     this.status = StatusConsulta.CANCELADA;
     this.motivoCancelamento = motivo;
   }
-
-  imprimirResumo(): void {
-    console.log(
-      "[Consulta #" +
-        this.id +
-        "] " +
-        this.animal.nome +
-        " | Vet: " +
-        this.veterinario +
-        " | Status: " +
-        this.status +
-        " | Valor: R$" +
-        this.valorConsulta +
-        " | Pago: " +
-        (this.pago ? "Sim" : "Não")
-    );
-  }
 }

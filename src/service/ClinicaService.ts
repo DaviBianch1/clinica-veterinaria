@@ -2,6 +2,7 @@ import { Animal } from "../model/Animal";
 import { Consulta } from "../model/Consulta";
 import { Veterinario } from "../model/Veterinario";
 import { EspecieAnimal } from "../types/enums";
+import { Formatador } from "../utils/Formatador";
 
 export class ClinicaService {
   private animais: Animal[] = [];
@@ -82,7 +83,7 @@ export class ClinicaService {
     let receita = 0;
 
     for (const c of this.consultas) {
-      c.imprimirResumo();
+      Formatador.imprimirResumoConsulta(c);
       if (c.pago) receita += c.valorConsulta;
       total++;
     }
@@ -93,7 +94,7 @@ export class ClinicaService {
   gerarRelatorioAnimais(): void {
     console.log("===== ANIMAIS CADASTRADOS =====");
     for (const a of this.animais) {
-      a.imprimirFicha();
+      Formatador.imprimirFichaAnimal(a);
     }
   }
 

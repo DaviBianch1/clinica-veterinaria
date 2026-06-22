@@ -41,22 +41,4 @@ export class Animal {
 
     return "";
   }
-
-  imprimirFicha(): void {
-    console.log("========== FICHA DO ANIMAL ==========");
-    console.log("Nome   : " + this.nome);
-    console.log("Espécie: " + this.especie);
-    console.log("Porte  : " + this.porte);
-    console.log("Peso   : " + this.peso + " kg");
-    console.log("Idade  : " + this.idade + " anos");
-    console.log(
-      "Dono   : " +
-        this.nomeDono +
-        " | CPF: " +
-        this.cpfDono +
-        " | Tel: " +
-        this.telefoneDono
-    );
-    console.log("=====================================");
-  }
 }
